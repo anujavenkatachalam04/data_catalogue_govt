@@ -1,8 +1,4 @@
-# TNeGA Data Catalogue
-
-**SFDB Metadata Catalogue** — cleaned and packaged for GitHub publication.
-
-**Author:** Anuja Venkatachalam, J-PAL SA
+# Data Catalogue
 
 ## Project structure
 ```
